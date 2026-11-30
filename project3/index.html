@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELVÉ | Coffee & Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">VELVÉ</div>
+  <span>COFFEE • BAKERY • LOVE</span>
+  <span>🛒 Cart: <b id="cartCount">0</b></span>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Welcome to VELVÉ</h1>
+    <p>Every cup tells a story.<br>Fresh coffee, warm bakery, unforgettable moments.</p>
+  </div>
+</section>
+
+<main>
+  <h2 class="section-title">Discover Our <span>Menu</span></h2>
+
+  <section class="filters">
+    <div class="filter-grid">
+      <div class="filter-box">
+        <h3>💰 Filter By Price</h3>
+        <div class="price-values">
+          <span>من: <b id="minLabel">30</b> EGP</span>
+          <span>إلى: <b id="maxLabel">250</b> EGP</span>
+        </div>
+        <div class="range-container">
+          <div class="track"><div class="track-fill" id="trackFill"></div></div>
+          <input type="range" id="minPrice" min="30" max="250" value="30" step="5">
+          <input type="range" id="maxPrice" min="30" max="250" value="250" step="5">
+        </div>
+      </div>
+
+      <div class="filter-box">
+        <h3>☕ Choose Your Size</h3>
+        <div class="size-value" id="sizeLabel">Medium</div>
+        <input type="range" min="0" max="2" step="1" value="1" id="sizeSlider" class="size-slider">
+        <div class="size-labels"><span>Small</span><span>Medium</span><span>Large</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="products"></section>
+
+  <section class="cart">
+    <div>
+      <h3>🛒 Your Shopping Cart</h3>
+      <p>Items: <span id="cartItems">0</span></p>
+    </div>
+    <div>Total: <strong id="cartTotal">0 EGP</strong></div>
+    <div class="cart-actions">
+      <button onclick="clearCart()">Clear Cart</button>
+      <a class="checkout-link" href="checkout.html">Checkout / إتمام الطلب</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <h2>VELVÉ</h2>
+  <p>Made with love & coffee ☕</p>
+  <p>© 2026 VELVÉ Coffee & Bakery</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
